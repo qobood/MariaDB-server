@@ -1954,7 +1954,7 @@ static uint join_same_trees(HUFF_COUNTS *huff_counts, uint trees)
     {
       i->tree->tree_number= ++tree_number;
       if (i->tree_buff)
-	continue;			/* Don't join intervall */
+	continue;			/* Don't join interval */
       for (j=i+1 ; j < last_count ; j++)
       {
 	if (! j->tree->tree_number && ! j->tree_buff)

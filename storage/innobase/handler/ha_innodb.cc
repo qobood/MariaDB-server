@@ -17770,7 +17770,7 @@ ha_innobase::get_auto_increment(
 		}
 
 		set_if_bigger(*first_value, autoinc);
-	/* Not in the middle of a mult-row INSERT. */
+	/* Not in the middle of a multi-row INSERT. */
 	} else if (m_prebuilt->autoinc_last_value == 0) {
 		set_if_bigger(*first_value, autoinc);
 	}

@@ -208,7 +208,7 @@ class ha_rocksdb : public my_core::handler {
   Rdb_string_writer m_pk_unpack_info;
 
   /*
-    ha_rockdb->index_read_map(.. HA_READ_KEY_EXACT or similar) will save here
+    ha_rocksdb->index_read_map(.. HA_READ_KEY_EXACT or similar) will save here
     mem-comparable form of the index lookup tuple.
   */
   uchar *m_sk_match_prefix;

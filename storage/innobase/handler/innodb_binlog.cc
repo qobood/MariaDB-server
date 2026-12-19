@@ -4298,7 +4298,7 @@ ibb_xid_hash::add_xid(const XID *xid, const binlog_oob_context *c)
   {
     /*
       Empty XA transaction, but we still need to ensure the prepare record
-      is kept until the (empty) transactions gets XA COMMMIT'ted.
+      is kept until the (empty) transactions gets XA COMMIT'ted.
     */
     uint64_t refcnt_file_no=
       active_binlog_file_no.load(std::memory_order_acquire);

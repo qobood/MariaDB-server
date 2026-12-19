@@ -156,7 +156,7 @@ typedef struct st_maria_info
   uint keys;                            /* Number of keys in use */
   uint options;                         /* HA_OPTION_... used */
   uint reflength;
-  int errkey,                           /* With key was dupplicated on err */
+  int errkey,                           /* With key was duplicated on err */
     sortkey;                            /* clustered by this key */
   File filenr;                          /* (uniq) filenr for datafile */
 } MARIA_INFO;

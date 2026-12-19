@@ -895,7 +895,7 @@ int partition_copy_to_s3(ms3_st *s3_client, const char *aws_bucket,
     goto err;
 
   /*
-    Note that because ha_partiton::rename_table() is called before
+    Note that because ha_partition::rename_table() is called before
     this function, the .par table already has it's final name!
   */
   fn_format(filename, path, "", ".par", MY_REPLACE_EXT);

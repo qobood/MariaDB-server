@@ -1047,7 +1047,7 @@ namespace open_query
   void oqgraph::init_row_ref(void *ref_ptr) throw()
   {
     // Placement new will cause a constructor to be called avoiding the assignment operator of intrusive_ptr
-    // This doesnt allocate any memory, assumes ref_ptr is the correct size(!)
+    // This doesn't allocate any memory, assumes ref_ptr is the correct size(!)
     new (ref_ptr) reference(); 
   }
 

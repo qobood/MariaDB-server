@@ -14,7 +14,7 @@
    along with this program; if not, write to the Free Software
    Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1335  USA */
 
-/* write whats in isam.log */
+/* write what's in isam.log */
 
 #ifndef USE_MY_FUNC
 #define USE_MY_FUNC

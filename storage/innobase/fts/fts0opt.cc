@@ -1022,7 +1022,7 @@ fts_optimize_word(
 		/* Determine the number of bytes copied to dst_node. */
 		copied = ulint(enc.src_ilist_ptr - src_node->ilist);
 
-		/* Can't copy more than whats in the vlc array. */
+		/* Can't copy more than what's in the vlc array. */
 		ut_a(copied <= src_node->ilist_size);
 
 		/* We are done with this node release the resources. */

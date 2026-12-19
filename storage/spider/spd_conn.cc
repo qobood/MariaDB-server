@@ -614,12 +614,12 @@ SPIDER_CONN *spider_create_conn(
   {// do not exist
     ip_port_conn = spider_create_ipport_conn(conn);
     if (!ip_port_conn) {
-      /* failed, always do not effect 'create conn' */
+      /* failed, always do not affect 'create conn' */
       pthread_mutex_unlock(&spider_ipport_conn_mutex);
       DBUG_RETURN(conn);
     }
     if (my_hash_insert(&spider_ipport_conns, (uchar *)ip_port_conn)) {
-      /* insert failed, always do not effect 'create conn' */
+      /* insert failed, always do not affect 'create conn' */
       pthread_mutex_unlock(&spider_ipport_conn_mutex);
       DBUG_RETURN(conn);
     }

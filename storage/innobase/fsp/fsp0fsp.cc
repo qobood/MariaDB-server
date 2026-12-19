@@ -3158,7 +3158,7 @@ std::ostream &fseg_header::to_stream(std::ostream &out) const
 }
 #endif /* UNIV_DEBUG */
 
-/** Get the latched page page or acquire the page.
+/** Get the latched page or acquire the page.
 @param page_id  page identifier to be acquired
 @param mtr      mini-transaction
 @param err      error code

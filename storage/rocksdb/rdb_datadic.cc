@@ -1298,11 +1298,11 @@ uint Rdb_key_def::pack_record(const TABLE *const tbl, uchar *const pack_buffer,
 
   // If n_key_parts is 0, it means all columns.
   // The following includes the 'extended key' tail.
-  // The 'extended key' includes primary key. This is done to 'uniqify'
+  // The 'extended key' includes primary key. This is done to 'uniquify'
   // non-unique indexes
   const bool use_all_columns = n_key_parts == 0 || n_key_parts == MAX_REF_PARTS;
 
-  // If hidden pk exists, but hidden pk wasnt passed in, we can't pack the
+  // If hidden pk exists, but hidden pk wasn't passed in, we can't pack the
   // hidden key part.  So we skip it (its always 1 part).
   if (hidden_pk_exists && !hidden_pk_id && use_all_columns) {
     n_key_parts = m_key_parts - 1;

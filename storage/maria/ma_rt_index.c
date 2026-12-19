@@ -980,7 +980,7 @@ static int maria_rtree_delete_req(MARIA_HA *info, const MARIA_KEY *key,
                 rt_PAGE_MIN_SIZE(keyinfo->block_length))
             {
               /* OK */
-              /* Calculate a new key value (MBR) for the shrinked block. */
+              /* Calculate a new key value (MBR) for the shrunk block. */
               MARIA_KEY tmp_key;
               tmp_key.keyinfo= keyinfo;
               tmp_key.data= k;

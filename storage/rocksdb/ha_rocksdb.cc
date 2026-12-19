@@ -5531,7 +5531,7 @@ static int rocksdb_init_func(void *const p) {
             ? rocksdb::NewClockCache(rocksdb_block_cache_size)
             : rocksdb::NewLRUCache(
                   rocksdb_block_cache_size, -1 /*num_shard_bits*/,
-                  false /*strict_capcity_limit*/,
+                  false /*strict_capacity_limit*/,
                   rocksdb_cache_high_pri_pool_ratio, memory_allocator);
     if (rocksdb_sim_cache_size > 0) {
       // Simulated cache enabled

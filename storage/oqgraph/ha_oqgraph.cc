@@ -500,7 +500,7 @@ int ha_oqgraph::open(const char *name, int mode, uint test_if_locked)
 
   // So, we took a peek inside handler::ha_open() and learned a few things:
   // * this->table is set by handler::ha_open() before calling open().
-  //   Note that from this we can only assume that MariaDB knows what it is doing and wont call open() other anything else
+  //   Note that from this we can only assume that MariaDB knows what it is doing and won't call open() other anything else
   //   relying on this-0>table, re-entrantly...
   // * this->table_share should never be set back to NULL, an assertion checks for this in ha_open() after open()
   // * this->table_share is initialised in the constructor of handler
@@ -818,7 +818,7 @@ static int parse_latch_string_to_legacy_int(const String& value, int &latch)
   // we have to exactly return in the latch column what was in the latch= clause
   // otherwise the rows get filtered out by the query optimiser.
 
-  // For the same reason, we cant simply treat latch='' as NO_SEARCH either.
+  // For the same reason, we can't simply treat latch='' as NO_SEARCH either.
 
   String latchValue = value;
   char *eptr;

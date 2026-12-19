@@ -473,7 +473,7 @@ int maria_extra(MARIA_HA *info, enum ha_extra_function function,
     }
     mysql_mutex_unlock(&share->intern_lock);
     break;
-  case HA_EXTRA_NORMAL:				/* Theese isn't in use */
+  case HA_EXTRA_NORMAL:				/* These isn't in use */
     info->quick_mode= 0;
     break;
   case HA_EXTRA_QUICK:

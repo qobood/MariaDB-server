@@ -324,7 +324,7 @@ int CSORT::Qsortx(void)
   } // end of Qsortx
 
 /***********************************************************************/
-/* Qstx:  Do a quicksort on index elements (just one int int).        */
+/* Qstx:  Do a quicksort on index elements (just one int).            */
 /* First, find the median element, and put that one in the first place */
 /* as the discriminator.  (This "median" is just the median of the     */
 /* first, last and middle elements).  (Using this median instead of    */
@@ -698,7 +698,7 @@ int CSORT::Qsortc(void)
   } // end of Qsortc
 
 /***********************************************************************/
-/*  Qstc:  Do a quicksort on index elements (just one int int).       */
+/*  Qstc:  Do a quicksort on index elements (just one int).           */
 /*  First, find the median element, and set it as the discriminator.   */
 /*  (This "median" is just the median of the first, last and middle    */
 /*  elements).  (Using this median instead of the first element is a   */

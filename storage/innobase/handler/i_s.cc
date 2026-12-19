@@ -2188,7 +2188,7 @@ i_s_fts_deleted_generic_fill(
 /*=========================*/
 	THD*		thd,		/*!< in: thread */
 	TABLE_LIST*	tables,		/*!< in/out: tables to fill */
-	ibool		being_deleted)	/*!< in: BEING_DELTED table */
+	ibool		being_deleted)	/*!< in: BEING_DELETED table */
 {
 	Field**			fields;
 	TABLE*			table = (TABLE*) tables->table;
