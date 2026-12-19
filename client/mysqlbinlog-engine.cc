@@ -678,7 +678,7 @@ again:
       /* Leaf node. */
       if (e->is_leftmost && !(e->right_file_no == 0 && e->right_offset == 0))
       {
-        /* Traverse the prior tree(s) in the forst. */
+        /* Traverse the prior tree(s) in the forest. */
         e->state= ST_traversing_prior_trees;
         chunk_rd->save_pos(&e->saved_pos);
         push_state(ST_initial, e->right_file_no, e->right_offset, true);

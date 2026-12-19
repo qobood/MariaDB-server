@@ -79,7 +79,7 @@ KEY_CACHE *multi_key_cache_search(uchar *key, uint length,
   Associate a key cache with a key
 
 
-  SYONOPSIS
+  SYNOPSIS
     multi_key_cache_set()
     key				key (path to table etc..)
     length			Length of key

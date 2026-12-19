@@ -317,7 +317,7 @@ struct MasterPos
   bool gtid_pos_set;
 } master_pos;
 
-/* if set, all results are concated and compared against this file */
+/* if set, all results are concatenated and compared against this file */
 const char *result_file_name= 0;
 
 typedef struct
@@ -4445,11 +4445,11 @@ void do_chmod_file(struct st_command *command)
 
 /*
   SYNOPSIS
-  do_file_exists
+  do_file_exist
   command	called command
 
   DESCRIPTION
-  fiile_exist <file_name>
+  file_exist <file_name>
   Check if file <file_name> exists
 */
 

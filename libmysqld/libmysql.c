@@ -2592,7 +2592,7 @@ int STDCALL mysql_stmt_execute(MYSQL_STMT *stmt)
 
   if (!mysql)
   {
-    /* Error is already set in mysql_detatch_stmt_list */
+    /* Error is already set in mysql_detach_stmt_list */
     DBUG_RETURN(1);
   }
 

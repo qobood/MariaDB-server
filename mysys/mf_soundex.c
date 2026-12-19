@@ -40,7 +40,7 @@
 
 static char get_scode(CHARSET_INFO * cs, char **ptr,pbool remove_garbage);
 
-		/* outputed string is 4 byte long */
+		/* outputted string is 4 byte long */
 		/* out_pntr can be == in_pntr */
 
 void soundex(CHARSET_INFO * cs,register char * out_pntr, char * in_pntr,

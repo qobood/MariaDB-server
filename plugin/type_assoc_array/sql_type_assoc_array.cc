@@ -2463,7 +2463,7 @@ bool Type_handler_assoc_array::
   /*
     Disallow wrong use of associative_array:
       CREATE TABLE t1 (a ASSOCIATIVE_ARRAY);
-      CREATE FUNCTION .. RETURN ASSOCIATEIVE ARRAY ..;
+      CREATE FUNCTION .. RETURN ASSOCIATIVE ARRAY ..;
   */
   if (!(tdef= dynamic_cast<const sp_type_def_composite2*>
                            (def->get_attr_const_generic_ptr(0))))

@@ -3514,7 +3514,7 @@ dynamic_column_update_many_fmt(DYNAMIC_COLUMN *str,
     }
     else
     {
-      /* Data did not exists. Add if it it's not NULL */
+      /* Data did not exists. Add if it's not NULL */
 
       if (plan[i].val->type == DYN_COL_NULL)
       {
